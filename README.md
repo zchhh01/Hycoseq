@@ -55,19 +55,19 @@ Chenhao Zeng, et al. *HyCoSeq: Contextual Hyperbolic Representation Learning for
 
 **Figure S1. Curvature analysis.**
 
-![Curvature analysis](./GitHub补充图/curvature_all_reference.png)
+![Curvature analysis](./supplementary/curvature_all_reference.png)
 
 **Figure S2. Residual parameter analysis.**
 
-![Residual parameter analysis](./GitHub补充图/beta2_all.png)
+![Residual parameter analysis](./supplementary/beta2_all.png)
 
 **Figure S3. Training time.**
 
-![Training time](./GitHub补充图/train_time_all.png)
+![Training time](./supplementary/train_time_all.png)
 
 **Figure S4. Inference time.**
 
-![Inference time](./GitHub补充图/inference_time_all.png)
+![Inference time](./supplementary/inference_time_all.png)
 
 ### Supplementary Tables
 
